@@ -1,0 +1,66 @@
+{
+  "course_name": "Khóa Học Đạo Diễn Điện Ảnh Chuyên Nghiệp",
+  "duration": "12 tuần",
+  "modules": [
+    {
+      "id": 1,
+      "title": "Tư Duy Đạo Diễn & Phân Tích Kịch Bản",
+      "lessons": [
+        "Đạo diễn là ai? Vai trò và trách nhiệm trên phim trường",
+        "Lịch sử các ngôn ngữ điện ảnh kinh điển",
+        "Kỹ thuật đọc hiểu và phân tích kịch bản dưới góc nhìn đạo diễn",
+        "Xây dựng Director's Treatment và Visual Style"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Ngôn Ngữ Hình Ảnh & Bố Cục",
+      "lessons": [
+        "Cỡ cảnh, góc máy và chuyển động máy (Camera Movement)",
+        "Tâm lý học của khung hình và màu sắc",
+        "Quy tắc 180 độ và các quy tắc bố cục cơ bản/nâng cao",
+        "Thực hành vẽ Storyboard và lập Shot list"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Chỉ Đạo Diễn Xuất (Directing Actors)",
+      "lessons": [
+        "Cách giao tiếp hiệu quả với diễn viên",
+        "Kỹ thuật phân tích tâm lý nhân vật (Beat by beat)",
+        "Casting: Cách chọn đúng người cho vai diễn",
+        "Chỉ đạo diễn xuất trong các thể loại: Kịch tính, Hài hước, Hành động"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Kỹ Thuật Hiện Trường & Dàn Cảnh (Mise-en-scène)",
+      "lessons": [
+        "Dàn cảnh và điều phối diễn viên trong không gian",
+        "Làm việc với Đạo diễn hình ảnh (DP) và Thiết kế mỹ thuật",
+        "Quản lý thời gian và áp lực trên phim trường",
+        "Thực hành quay bài tập ngắn tại studio"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Hậu Kỳ & Hoàn Thiện Tác Phẩm",
+      "lessons": [
+        "Tư duy dựng phim: Kể chuyện lần thứ ba",
+        "Âm thanh và âm nhạc trong điện ảnh",
+        "Quy trình Color Grading và kỹ xảo cơ bản",
+        "Xuất phim và các tiêu chuẩn trình chiếu quốc tế"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Đồ Án Tốt Nghiệp",
+      "lessons": [
+        "Pitching dự án phim ngắn",
+        "Sản xuất phim tốt nghiệp (3-5 phút)",
+        "Công chiếu và nhận xét từ hội đồng chuyên môn",
+        "Định hướng nghề nghiệp và xây dựng Portfolio"
+      ]
+    }
+  ]
+}

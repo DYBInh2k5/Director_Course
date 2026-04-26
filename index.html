@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khóa Học Đạo Diễn Điện Ảnh Chuyên Nghiệp</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap');
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1485846234645-a62644f84728?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .nav-scrolled {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navigation -->
+    <nav id="mainNav" class="fixed w-full z-50 transition-all duration-300 py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <i class="fas fa-film text-indigo-500 text-3xl mr-2"></i>
+                    <span class="font-bold text-2xl tracking-tighter text-white nav-logo-text">DIRECTOR<span class="text-indigo-500">.</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#curriculum" class="text-white hover:text-indigo-400 font-medium transition nav-link">Chương trình</a>
+                        <a href="#outcomes" class="text-white hover:text-indigo-400 font-medium transition nav-link">Giá trị</a>
+                        <a href="#mentor" class="text-white hover:text-indigo-400 font-medium transition nav-link">Giảng viên</a>
+                        <a href="#pricing" class="text-white hover:text-indigo-400 font-medium transition nav-link">Học phí</a>
+                        <a href="#register" class="bg-indigo-600 text-white px-6 py-2.5 rounded-full font-bold hover:bg-indigo-700 transition transform hover:scale-105 shadow-lg shadow-indigo-500/30">Đăng ký ngay</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient h-[600px] flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-3xl">
+            <h1 class="text-5xl md:text-6xl font-extrabold mb-6 leading-tight">Biến Tầm Nhìn Thành Tuyệt Tác Điện Ảnh</h1>
+            <p class="text-xl md:text-2xl mb-8 text-gray-200">Khóa học đạo diễn toàn diện từ tư duy nghệ thuật đến kỹ thuật hiện trường chuyên nghiệp.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#curriculum" class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-4 rounded-full text-lg font-semibold transition transform hover:scale-105">Khám phá lộ trình</a>
+                <a href="#" class="bg-white hover:bg-gray-100 text-gray-900 px-8 py-4 rounded-full text-lg font-semibold transition transform hover:scale-105">Xem Trailer</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <div class="bg-white py-16 border-b relative z-10 -mt-10 mx-4 md:mx-auto max-w-6xl rounded-3xl shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <p class="text-5xl font-extrabold text-indigo-600 mb-2">12</p>
+                    <p class="text-gray-500 font-semibold uppercase tracking-widest text-xs">Tuần học</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <p class="text-5xl font-extrabold text-indigo-600 mb-2">24</p>
+                    <p class="text-gray-500 font-semibold uppercase tracking-widest text-xs">Bài giảng</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <p class="text-5xl font-extrabold text-indigo-600 mb-2">05</p>
+                    <p class="text-gray-500 font-semibold uppercase tracking-widest text-xs">Dự án thực tế</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="400">
+                    <p class="text-5xl font-extrabold text-indigo-600 mb-2">1-1</p>
+                    <p class="text-gray-500 font-semibold uppercase tracking-widest text-xs">Mentoring</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Learning Outcomes Section -->
+    <section id="outcomes" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Bạn Sẽ Nhận Được Gì?</h2>
+                <div class="w-24 h-1 bg-indigo-600 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div class="text-center group" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="w-20 h-20 bg-indigo-50 text-indigo-600 rounded-3xl flex items-center justify-center mx-auto mb-6 transition transform group-hover:rotate-12 group-hover:bg-indigo-600 group-hover:text-white">
+                        <i class="fas fa-magic text-3xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Tư Duy Đột Phá</h4>
+                    <p class="text-gray-600 leading-relaxed">Phát triển tầm nhìn nghệ thuật riêng biệt, không hòa lẫn trong đám đông.</p>
+                </div>
+                <div class="text-center group" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="w-20 h-20 bg-indigo-50 text-indigo-600 rounded-3xl flex items-center justify-center mx-auto mb-6 transition transform group-hover:rotate-12 group-hover:bg-indigo-600 group-hover:text-white">
+                        <i class="fas fa-video text-3xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Kỹ Thuật Bậc Thầy</h4>
+                    <p class="text-gray-600 leading-relaxed">Làm chủ mọi thiết bị điện ảnh hiện đại nhất từ RED đến ARRI.</p>
+                </div>
+                <div class="text-center group" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="w-20 h-20 bg-indigo-50 text-indigo-600 rounded-3xl flex items-center justify-center mx-auto mb-6 transition transform group-hover:rotate-12 group-hover:bg-indigo-600 group-hover:text-white">
+                        <i class="fas fa-network-wired text-3xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Mạng Lưới Kết Nối</h4>
+                    <p class="text-gray-600 leading-relaxed">Kết nối với các nhà sản xuất, diễn viên và chuyên gia hàng đầu.</p>
+                </div>
+                <div class="text-center group" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="w-20 h-20 bg-indigo-50 text-indigo-600 rounded-3xl flex items-center justify-center mx-auto mb-6 transition transform group-hover:rotate-12 group-hover:bg-indigo-600 group-hover:text-white">
+                        <i class="fas fa-certificate text-3xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Chứng Chỉ Quốc Tế</h4>
+                    <p class="text-gray-600 leading-relaxed">Chứng chỉ có giá trị giúp bạn tự tin ứng tuyển vào các dự án lớn.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-24 bg-gray-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Đầu Tư Cho Sự Nghiệp</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">Chọn gói học phù hợp với mục tiêu và ngân sách của bạn.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Basic Plan -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm border border-gray-100 flex flex-col" data-aos="fade-right">
+                    <h4 class="text-xl font-bold mb-2">Khởi Đầu</h4>
+                    <div class="flex items-baseline mb-8">
+                        <span class="text-4xl font-extrabold">9.9tr</span>
+                        <span class="text-gray-500 ml-2">/khóa</span>
+                    </div>
+                    <ul class="space-y-4 mb-10 flex-grow">
+                        <li class="flex items-center text-gray-600"><i class="fas fa-check text-green-500 mr-3"></i> 24 bài giảng online</li>
+                        <li class="flex items-center text-gray-600"><i class="fas fa-check text-green-500 mr-3"></i> Tài liệu hướng dẫn bản mềm</li>
+                        <li class="flex items-center text-gray-600"><i class="fas fa-check text-green-500 mr-3"></i> Tham gia cộng đồng học viên</li>
+                    </ul>
+                    <a href="#register" class="w-full text-center py-4 rounded-xl border-2 border-indigo-600 text-indigo-600 font-bold hover:bg-indigo-600 hover:text-white transition">Chọn gói này</a>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="bg-white p-10 rounded-3xl shadow-2xl border-2 border-indigo-600 flex flex-col relative" data-aos="fade-up">
+                    <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-indigo-600 text-white px-4 py-1 rounded-full text-sm font-bold uppercase tracking-widest">Phổ biến nhất</div>
+                    <h4 class="text-xl font-bold mb-2 text-indigo-600">Chuyên Nghiệp</h4>
+                    <div class="flex items-baseline mb-8">
+                        <span class="text-4xl font-extrabold">19.9tr</span>
+                        <span class="text-gray-500 ml-2">/khóa</span>
+                    </div>
+                    <ul class="space-y-4 mb-10 flex-grow">
+                        <li class="flex items-center text-gray-600"><i class="fas fa-check text-green-500 mr-3"></i> Tất cả từ gói Khởi Đầu</li>
+                        <li class="flex items-center text-gray-600"><i class="fas fa-check text-green-500 mr-3"></i> 12 buổi thực hành tại Studio</li>
+                        <li class="flex items-center text-gray-600"><i class="fas fa-check text-green-500 mr-3"></i> Hỗ trợ thiết bị quay đồ án</li>
+                        <li class="flex items-center text-gray-600"><i class="fas fa-check text-green-500 mr-3"></i> Chứng chỉ hoàn thành</li>
+                    </ul>
+                    <a href="#register" class="w-full text-center py-4 rounded-xl bg-indigo-600 text-white font-bold hover:bg-indigo-700 transition shadow-lg shadow-indigo-200">Đăng ký ngay</a>
+                </div>
+
+                <!-- Master Plan -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm border border-gray-100 flex flex-col" data-aos="fade-left">
+                    <h4 class="text-xl font-bold mb-2">Đặc Quyền</h4>
+                    <div class="flex items-baseline mb-8">
+                        <span class="text-4xl font-extrabold">39.9tr</span>
+                        <span class="text-gray-500 ml-2">/khóa</span>
+                    </div>
+                    <ul class="space-y-4 mb-10 flex-grow">
+                        <li class="flex items-center text-gray-600"><i class="fas fa-check text-green-500 mr-3"></i> Tất cả từ gói Chuyên Nghiệp</li>
+                        <li class="flex items-center text-gray-600"><i class="fas fa-check text-green-500 mr-3"></i> 1-1 Mentoring với Đạo diễn</li>
+                        <li class="flex items-center text-gray-600"><i class="fas fa-check text-green-500 mr-3"></i> Cam kết việc làm sau tốt nghiệp</li>
+                        <li class="flex items-center text-gray-600"><i class="fas fa-check text-green-500 mr-3"></i> Tài trợ 100% kinh phí phim đầu tay</li>
+                    </ul>
+                    <a href="#register" class="w-full text-center py-4 rounded-xl border-2 border-gray-200 text-gray-900 font-bold hover:border-indigo-600 hover:text-indigo-600 transition">Liên hệ tư vấn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="py-16 bg-white border-y border-gray-100 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-gray-400 font-bold uppercase tracking-[0.3em] text-xs mb-10">Đối tác chiến lược & Nhà tuyển dụng</p>
+            <div class="flex flex-wrap justify-center items-center gap-12 md:gap-24 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+                <i class="fab fa-amazon-pay text-5xl"></i>
+                <i class="fab fa-apple-pay text-5xl"></i>
+                <i class="fab fa-google-pay text-5xl"></i>
+                <i class="fab fa-cc-visa text-5xl"></i>
+                <i class="fab fa-cc-mastercard text-5xl"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Section -->
+    <section id="curriculum" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Lộ Trình Đào Tạo</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">Từ một người yêu phim trở thành người kể chuyện bằng hình ảnh chuyên nghiệp.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Module 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 cursor-pointer" onclick="showModule(1)" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-brain text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Phần 1: Tư Duy Đạo Diễn</h3>
+                    <p class="text-gray-600 mb-4">Hiểu vai trò của đạo diễn, cách đọc kịch bản và xây dựng tầm nhìn nghệ thuật.</p>
+                    <button class="text-indigo-600 font-semibold flex items-center hover:text-indigo-700">
+                        Xem chi tiết <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </button>
+                </div>
+
+                <!-- Module 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 cursor-pointer" onclick="showModule(2)" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-eye text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Phần 2: Ngôn Ngữ Hình Ảnh</h3>
+                    <p class="text-gray-600 mb-4">Làm chủ cỡ cảnh, góc máy, ánh sáng và bố cục để kể chuyện hình ảnh.</p>
+                    <button class="text-indigo-600 font-semibold flex items-center hover:text-indigo-700">
+                        Xem chi tiết <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </button>
+                </div>
+
+                <!-- Module 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 cursor-pointer" onclick="showModule(3)" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-users text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Phần 3: Làm Việc Với Diễn Viên</h3>
+                    <p class="text-gray-600 mb-4">Kỹ thuật casting, chỉ đạo diễn xuất và tạo ra khoảnh khắc chân thực.</p>
+                    <button class="text-indigo-600 font-semibold flex items-center hover:text-indigo-700">
+                        Xem chi tiết <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </button>
+                </div>
+
+                <!-- Module 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 cursor-pointer" onclick="showModule(4)" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-clapperboard text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Phần 4: Quản Lý Sản Xuất</h3>
+                    <p class="text-gray-600 mb-4">Tổ chức đoàn phim, làm việc with các bộ phận và quản lý rủi ro.</p>
+                    <button class="text-indigo-600 font-semibold flex items-center hover:text-indigo-700">
+                        Xem chi tiết <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </button>
+                </div>
+
+                <!-- Module 5 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 cursor-pointer" onclick="showModule(5)" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-scissors text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Phần 5: Nghệ Thuật Dựng Phim</h3>
+                    <p class="text-gray-600 mb-4">Nhịp điệu, cấu trúc và cách hoàn thiện bộ phim trong phòng dựng.</p>
+                    <button class="text-indigo-600 font-semibold flex items-center hover:text-indigo-700">
+                        Xem chi tiết <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </button>
+                </div>
+
+                <!-- Module 6 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 cursor-pointer" onclick="showModule(6)" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-trophy text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Phần 6: Đồ Án Tốt Nghiệp</h3>
+                    <p class="text-gray-600 mb-4">Trực tiếp đạo diễn một phim ngắn với sự hỗ trợ từ đội ngũ chuyên nghiệp.</p>
+                    <button class="text-indigo-600 font-semibold flex items-center hover:text-indigo-700">
+                        Xem chi tiết <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="moduleModal" class="fixed inset-0 bg-black bg-opacity-50 z-[60] hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="p-8">
+                <div class="flex justify-between items-start mb-6">
+                    <div id="modalIcon" class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-info-circle text-xl"></i>
+                    </div>
+                    <button onclick="closeModal()" class="text-gray-400 hover:text-gray-600 transition">
+                        <i class="fas fa-times text-2xl"></i>
+                    </button>
+                </div>
+                <h3 id="modalTitle" class="text-2xl font-bold mb-4">Tên Học Phần</h3>
+                <div id="modalContent" class="space-y-4">
+                    <!-- Lessons will be injected here -->
+                </div>
+                <div class="mt-8 pt-6 border-t">
+                    <button onclick="closeModal()" class="w-full bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+                        Đóng
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            easing: 'ease-in-out'
+        });
+
+        // Sticky Navigation Logic
+        const nav = document.getElementById('mainNav');
+        const logoText = document.querySelector('.nav-logo-text');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('nav-scrolled', 'py-2');
+                nav.classList.remove('py-4');
+                logoText.classList.remove('text-white');
+                logoText.classList.add('text-gray-900');
+                navLinks.forEach(link => {
+                    link.classList.remove('text-white');
+                    link.classList.add('text-gray-600');
+                });
+            } else {
+                nav.classList.remove('nav-scrolled', 'py-2');
+                nav.classList.add('py-4');
+                logoText.classList.add('text-white');
+                logoText.classList.remove('text-gray-900');
+                navLinks.forEach(link => {
+                    link.classList.add('text-white');
+                    link.classList.remove('text-gray-600');
+                });
+            }
+        });
+
+        function toggleFaq(id) {
+            const answer = document.getElementById(`faq-answer-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+            
+            if (answer.classList.contains('hidden')) {
+                answer.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                answer.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        const syllabusData = {
+            1: {
+                title: "Tư Duy Đạo Diễn & Phân Tích Kịch Bản",
+                icon: "fa-brain",
+                lessons: [
+                    "Đạo diễn là ai? Vai trò và trách nhiệm trên phim trường",
+                    "Lịch sử các ngôn ngữ điện ảnh kinh điển",
+                    "Kỹ thuật đọc hiểu và phân tích kịch bản dưới góc nhìn đạo diễn",
+                    "Xây dựng Director's Treatment và Visual Style"
+                ]
+            },
+            2: {
+                title: "Ngôn Ngữ Hình Ảnh & Bố Cục",
+                icon: "fa-eye",
+                lessons: [
+                    "Cỡ cảnh, góc máy và chuyển động máy (Camera Movement)",
+                    "Tâm lý học của khung hình và màu sắc",
+                    "Quy tắc 180 độ và các quy tắc bố cục cơ bản/nâng cao",
+                    "Thực hành vẽ Storyboard và lập Shot list"
+                ]
+            },
+            3: {
+                title: "Chỉ Đạo Diễn Xuất (Directing Actors)",
+                icon: "fa-users",
+                lessons: [
+                    "Cách giao tiếp hiệu quả với diễn viên",
+                    "Kỹ thuật phân tích tâm lý nhân vật (Beat by beat)",
+                    "Casting: Cách chọn đúng người cho vai diễn",
+                    "Chỉ đạo diễn xuất trong các thể loại: Kịch tính, Hài hước, Hành động"
+                ]
+            },
+            4: {
+                title: "Kỹ Thuật Hiện Trường & Dàn Cảnh",
+                icon: "fa-clapperboard",
+                lessons: [
+                    "Dàn cảnh và điều phối diễn viên trong không gian",
+                    "Làm việc với Đạo diễn hình ảnh (DP) và Thiết kế mỹ thuật",
+                    "Quản lý thời gian và áp lực trên phim trường",
+                    "Thực hành quay bài tập ngắn tại studio"
+                ]
+            },
+            5: {
+                title: "Hậu Kỳ & Hoàn Thiện Tác Phẩm",
+                icon: "fa-scissors",
+                lessons: [
+                    "Tư duy dựng phim: Kể chuyện lần thứ ba",
+                    "Âm thanh và âm nhạc trong điện ảnh",
+                    "Quy trình Color Grading và kỹ xảo cơ bản",
+                    "Xuất phim và các tiêu chuẩn trình chiếu quốc tế"
+                ]
+            },
+            6: {
+                title: "Đồ Án Tốt Nghiệp",
+                icon: "fa-trophy",
+                lessons: [
+                    "Pitching dự án phim ngắn",
+                    "Sản xuất phim tốt nghiệp (3-5 phút)",
+                    "Công chiếu và nhận xét từ hội đồng chuyên môn",
+                    "Định hướng nghề nghiệp và xây dựng Portfolio"
+                ]
+            }
+        };
+
+        function showModule(id) {
+            const module = syllabusData[id];
+            const modal = document.getElementById('moduleModal');
+            const title = document.getElementById('modalTitle');
+            const content = document.getElementById('modalContent');
+            const icon = document.getElementById('modalIcon');
+
+            title.innerText = module.title;
+            icon.innerHTML = `<i class="fas ${module.icon} text-xl"></i>`;
+            
+            content.innerHTML = module.lessons.map(lesson => `
+                <div class="flex items-start p-3 bg-gray-50 rounded-lg">
+                    <i class="fas fa-play-circle text-indigo-500 mt-1 mr-3"></i>
+                    <span class="text-gray-700">${lesson}</span>
+                </div>
+            `).join('');
+
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('moduleModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('moduleModal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+    </script>
+
+
+    <!-- Mentors Section -->
+    <section id="mentor" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Đội Ngũ Giảng Viên</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">Học hỏi trực tiếp từ những đạo diễn và chuyên gia hàng đầu trong ngành điện ảnh.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Mentor 1 -->
+                <div class="group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative overflow-hidden rounded-2xl mb-6 aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Mentor" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div class="flex space-x-4 text-white">
+                                <a href="#" class="hover:text-indigo-400"><i class="fab fa-linkedin text-xl"></i></a>
+                                <a href="#" class="hover:text-indigo-400"><i class="fab fa-imdb text-xl"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-1">Đạo diễn Trần Anh</h3>
+                    <p class="text-indigo-600 font-medium mb-3">Đạo diễn - Biên kịch</p>
+                    <p class="text-gray-600 text-sm">Hơn 15 năm kinh nghiệm, sở hữu nhiều giải thưởng điện ảnh quốc tế danh giá.</p>
+                </div>
+
+                <!-- Mentor 2 -->
+                <div class="group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative overflow-hidden rounded-2xl mb-6 aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Mentor" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div class="flex space-x-4 text-white">
+                                <a href="#" class="hover:text-indigo-400"><i class="fab fa-linkedin text-xl"></i></a>
+                                <a href="#" class="hover:text-indigo-400"><i class="fab fa-instagram text-xl"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-1">NSƯT Lê Mai</h3>
+                    <p class="text-indigo-600 font-medium mb-3">Chuyên gia Diễn xuất</p>
+                    <p class="text-gray-600 text-sm">Giảng viên gạo cội, người đứng sau thành công của nhiều ngôi sao màn ảnh Việt.</p>
+                </div>
+
+                <!-- Mentor 3 -->
+                <div class="group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="relative overflow-hidden rounded-2xl mb-6 aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Mentor" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div class="flex space-x-4 text-white">
+                                <a href="#" class="hover:text-indigo-400"><i class="fab fa-linkedin text-xl"></i></a>
+                                <a href="#" class="hover:text-indigo-400"><i class="fab fa-vimeo-v text-xl"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-1">Alex Nguyễn</h3>
+                    <p class="text-indigo-600 font-medium mb-3">Đạo diễn Hình ảnh (DP)</p>
+                    <p class="text-gray-600 text-sm">Chuyên gia hình ảnh với phong cách duy mỹ, đã thực hiện hàng trăm MV và TVC lớn.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Projects -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Dự Án Tiêu Biểu</h2>
+                    <p class="text-gray-400 max-w-xl text-lg">Những tác phẩm xuất sắc được thực hiện bởi học viên các khóa trước.</p>
+                </div>
+                <a href="#" class="mt-6 md:mt-0 text-indigo-400 font-semibold hover:text-indigo-300 transition flex items-center">
+                    Xem tất cả dự án <i class="fas fa-chevron-right ml-2"></i>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Project 1 -->
+                <div class="group relative overflow-hidden rounded-3xl" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Project" class="w-full h-[400px] object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-8 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                        <span class="text-indigo-400 font-bold mb-2">Phim Ngắn - 2023</span>
+                        <h3 class="text-2xl font-bold text-white mb-2">Lạc Giữa Hào Quang</h3>
+                        <p class="text-gray-300 text-sm mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">Đồ án tốt nghiệp xuất sắc khóa K05, đạt giải "Phim ngắn ấn tượng" tại liên hoan phim sinh viên.</p>
+                        <a href="#" class="inline-flex items-center text-white font-semibold">
+                            Xem phim <i class="fas fa-play-circle ml-2 text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group relative overflow-hidden rounded-3xl" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Project" class="w-full h-[400px] object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-8 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                        <span class="text-indigo-400 font-bold mb-2">Music Video - 2024</span>
+                        <h3 class="text-2xl font-bold text-white mb-2">Chạm Vào Ký Ức</h3>
+                        <p class="text-gray-300 text-sm mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">Sản phẩm thực tế trong module 5, thực hiện cho nghệ sĩ indie nổi tiếng với hơn 1M lượt xem.</p>
+                        <a href="#" class="inline-flex items-center text-white font-semibold">
+                            Xem phim <i class="fas fa-play-circle ml-2 text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Câu Hỏi Thường Gặp</h2>
+                <p class="text-gray-600 text-lg">Mọi điều bạn cần biết về khóa học.</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="w-full flex justify-between items-center p-6 text-left hover:bg-gray-50 transition" onclick="toggleFaq(1)">
+                        <span class="font-bold text-gray-900">Tôi không có kinh nghiệm về quay phim có học được không?</span>
+                        <i id="faq-icon-1" class="fas fa-chevron-down text-gray-400 transition-transform"></i>
+                    </button>
+                    <div id="faq-answer-1" class="hidden p-6 pt-0 text-gray-600 border-t border-gray-100">
+                        Hoàn toàn được! Khóa học được thiết kế từ căn bản đến nâng cao. Chúng tôi sẽ hướng dẫn bạn từ những khái niệm sơ khai nhất về ngôn ngữ hình ảnh.
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="w-full flex justify-between items-center p-6 text-left hover:bg-gray-50 transition" onclick="toggleFaq(2)">
+                        <span class="font-bold text-gray-900">Khóa học có hỗ trợ thiết bị quay phim không?</span>
+                        <i id="faq-icon-2" class="fas fa-chevron-down text-gray-400 transition-transform"></i>
+                    </button>
+                    <div id="faq-answer-2" class="hidden p-6 pt-0 text-gray-600 border-t border-gray-100">
+                        Có. Director Academy hỗ trợ đầy đủ các thiết bị chuyên nghiệp (Máy quay, đèn, gimbal, thiết bị âm thanh) trong suốt quá trình thực hành và làm đồ án tốt nghiệp.
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="w-full flex justify-between items-center p-6 text-left hover:bg-gray-50 transition" onclick="toggleFaq(3)">
+                        <span class="font-bold text-gray-900">Sau khóa học tôi có cơ hội việc làm như thế nào?</span>
+                        <i id="faq-icon-3" class="fas fa-chevron-down text-gray-400 transition-transform"></i>
+                    </button>
+                    <div id="faq-answer-3" class="hidden p-6 pt-0 text-gray-600 border-t border-gray-100">
+                        Chúng tôi có mạng lưới liên kết với các Production House hàng đầu. Những học viên xuất sắc sẽ được giới thiệu thực tập và làm việc ngay sau khi tốt nghiệp.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="py-20 bg-indigo-600">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+                <div class="md:w-1/2 p-12 bg-indigo-50">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Bắt đầu hành trình của bạn ngay hôm nay</h2>
+                    <p class="text-gray-600 mb-8">Để lại thông tin để nhận tư vấn chi tiết về lộ trình học và ưu đãi học phí lên đến 20%.</p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i> Kiểm tra năng lực miễn phí
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i> Tham quan phim trường thực tế
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i> Tài liệu chuyên sâu độc quyền
+                        </li>
+                    </ul>
+                    <div class="flex items-center space-x-4">
+                        <div class="flex -space-x-3">
+                            <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=1" alt="">
+                            <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=2" alt="">
+                            <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=3" alt="">
+                        </div>
+                        <p class="text-sm text-gray-500 font-medium">Hơn 500+ học viên đã tham gia</p>
+                    </div>
+                </div>
+                <div class="md:w-1/2 p-12">
+                    <form onsubmit="event.preventDefault(); alert('Cảm ơn bạn đã đăng ký! Chúng tôi sẽ liên hệ sớm nhất.');" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Họ và tên</label>
+                            <input type="text" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition outline-none" placeholder="Nguyễn Văn A">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Số điện thoại</label>
+                            <input type="tel" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition outline-none" placeholder="0901 234 567">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition outline-none" placeholder="name@example.com">
+                        </div>
+                        <button type="submit" class="w-full bg-indigo-600 text-white py-4 rounded-xl font-bold text-lg hover:bg-indigo-700 transition shadow-lg shadow-indigo-200">
+                            Đăng ký tư vấn ngay
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex justify-center items-center mb-6">
+                <i class="fas fa-film text-indigo-400 text-3xl mr-3"></i>
+                <span class="font-bold text-2xl">Director Academy</span>
+            </div>
+            <p class="text-gray-400 mb-8">Nơi nuôi dưỡng những tài năng điện ảnh tương lai.</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-facebook-f text-xl"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-youtube text-xl"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-instagram text-xl"></i></a>
+            </div>
+            <p class="text-gray-500 text-sm">© 2026 Director Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
